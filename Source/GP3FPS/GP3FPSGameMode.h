@@ -13,6 +13,7 @@ class AGP3FPSGameMode : public AGameModeBase
 
 public:
 	AGP3FPSGameMode();
+    void ScheduleRespawn(AController* DeadController);
 
 protected:
     virtual void HandleStartingNewPlayer_Implementation(
